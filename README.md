@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/anu361/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0551-student-attendance-record-i](https://github.com/anu361/LeetCode/tree/master/0551-student-attendance-record-i) |
 | [1234-replace-the-substring-for-balanced-string](https://github.com/anu361/LeetCode/tree/master/1234-replace-the-substring-for-balanced-string) |
+| [2288-apply-discount-to-prices](https://github.com/anu361/LeetCode/tree/master/2288-apply-discount-to-prices) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/anu361/LeetCode/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/anu361/LeetCode/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/anu361/LeetCode/tree/master/3517-smallest-palindromic-rearrangement-i) |
