@@ -335,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/anu361/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0407-trapping-rain-water-ii](https://github.com/anu361/LeetCode/tree/master/0407-trapping-rain-water-ii) |
 | [0506-relative-ranks](https://github.com/anu361/LeetCode/tree/master/0506-relative-ranks) |
+| [0743-network-delay-time](https://github.com/anu361/LeetCode/tree/master/0743-network-delay-time) |
 | [0973-k-closest-points-to-origin](https://github.com/anu361/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/anu361/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Bucket Sort
@@ -356,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/anu361/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/anu361/LeetCode/tree/master/0322-coin-change) |
 | [0407-trapping-rain-water-ii](https://github.com/anu361/LeetCode/tree/master/0407-trapping-rain-water-ii) |
+| [0743-network-delay-time](https://github.com/anu361/LeetCode/tree/master/0743-network-delay-time) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/anu361/LeetCode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/anu361/LeetCode/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anu361/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
@@ -368,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/anu361/LeetCode/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/anu361/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/anu361/LeetCode/tree/master/0543-diameter-of-binary-tree) |
+| [0743-network-delay-time](https://github.com/anu361/LeetCode/tree/master/0743-network-delay-time) |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/anu361/LeetCode/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anu361/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## DP on Trees
@@ -386,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/anu361/LeetCode/tree/master/0743-network-delay-time) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anu361/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Matrix
 |  |
@@ -461,4 +465,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/anu361/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/anu361/LeetCode/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/anu361/LeetCode/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
