@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/anu361/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/anu361/LeetCode/tree/master/0342-power-of-four) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/anu361/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/anu361/LeetCode/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/anu361/LeetCode/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/anu361/LeetCode/tree/master/3514-number-of-unique-xor-triplets-ii) |
 ## Array
@@ -266,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0173-binary-search-tree-iterator](https://github.com/anu361/LeetCode/tree/master/0173-binary-search-tree-iterator) |
 | [0226-invert-binary-tree](https://github.com/anu361/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/anu361/LeetCode/tree/master/0543-diameter-of-binary-tree) |
+| [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/anu361/LeetCode/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -291,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0173-binary-search-tree-iterator](https://github.com/anu361/LeetCode/tree/master/0173-binary-search-tree-iterator) |
 | [0226-invert-binary-tree](https://github.com/anu361/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/anu361/LeetCode/tree/master/0543-diameter-of-binary-tree) |
+| [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/anu361/LeetCode/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
 ## Quicksort
 |  |
 | ------- |
@@ -326,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/anu361/LeetCode/tree/master/0322-coin-change) |
 | [0407-trapping-rain-water-ii](https://github.com/anu361/LeetCode/tree/master/0407-trapping-rain-water-ii) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/anu361/LeetCode/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/anu361/LeetCode/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anu361/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Depth-First Search
 |  |
@@ -335,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/anu361/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/anu361/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/anu361/LeetCode/tree/master/0543-diameter-of-binary-tree) |
+| [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/anu361/LeetCode/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/anu361/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## DP on Trees
 |  |
