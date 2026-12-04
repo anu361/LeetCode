@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/anu361/LeetCode/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/anu361/LeetCode/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/anu361/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0420-strong-password-checker](https://github.com/anu361/LeetCode/tree/master/0420-strong-password-checker) |
 | [0551-student-attendance-record-i](https://github.com/anu361/LeetCode/tree/master/0551-student-attendance-record-i) |
 | [1234-replace-the-substring-for-balanced-string](https://github.com/anu361/LeetCode/tree/master/1234-replace-the-substring-for-balanced-string) |
 | [1447-simplified-fractions](https://github.com/anu361/LeetCode/tree/master/1447-simplified-fractions) |
@@ -217,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/anu361/LeetCode/tree/master/0045-jump-game-ii) |
+| [0420-strong-password-checker](https://github.com/anu361/LeetCode/tree/master/0420-strong-password-checker) |
 | [0781-rabbits-in-forest](https://github.com/anu361/LeetCode/tree/master/0781-rabbits-in-forest) |
 ## Backtracking
 |  |
@@ -364,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/anu361/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/anu361/LeetCode/tree/master/0355-design-twitter) |
 | [0407-trapping-rain-water-ii](https://github.com/anu361/LeetCode/tree/master/0407-trapping-rain-water-ii) |
+| [0420-strong-password-checker](https://github.com/anu361/LeetCode/tree/master/0420-strong-password-checker) |
 | [0506-relative-ranks](https://github.com/anu361/LeetCode/tree/master/0506-relative-ranks) |
 | [0743-network-delay-time](https://github.com/anu361/LeetCode/tree/master/0743-network-delay-time) |
 | [0973-k-closest-points-to-origin](https://github.com/anu361/LeetCode/tree/master/0973-k-closest-points-to-origin) |
