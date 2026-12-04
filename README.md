@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/anu361/LeetCode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/anu361/LeetCode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/anu361/LeetCode/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/anu361/LeetCode/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/anu361/LeetCode/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/anu361/LeetCode/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/anu361/LeetCode/tree/master/0096-unique-binary-search-trees) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/anu361/LeetCode/tree/master/0059-spiral-matrix-ii) |
+| [0067-add-binary](https://github.com/anu361/LeetCode/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/anu361/LeetCode/tree/master/0258-add-digits) |
 | [0682-baseball-game](https://github.com/anu361/LeetCode/tree/master/0682-baseball-game) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anu361/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -43,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/anu361/LeetCode/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/anu361/LeetCode/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/anu361/LeetCode/tree/master/0089-gray-code) |
 | [0287-find-the-duplicate-number](https://github.com/anu361/LeetCode/tree/master/0287-find-the-duplicate-number) |
@@ -113,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/anu361/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/anu361/LeetCode/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/anu361/LeetCode/tree/master/0049-group-anagrams) |
+| [0067-add-binary](https://github.com/anu361/LeetCode/tree/master/0067-add-binary) |
 | [0139-word-break](https://github.com/anu361/LeetCode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/anu361/LeetCode/tree/master/0140-word-break-ii) |
 | [0224-basic-calculator](https://github.com/anu361/LeetCode/tree/master/0224-basic-calculator) |
