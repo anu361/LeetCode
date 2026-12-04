@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/anu361/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0120-triangle](https://github.com/anu361/LeetCode/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/anu361/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0139-word-break](https://github.com/anu361/LeetCode/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/anu361/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/anu361/LeetCode/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/anu361/LeetCode/tree/master/0198-house-robber) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/anu361/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/anu361/LeetCode/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/anu361/LeetCode/tree/master/0049-group-anagrams) |
+| [0139-word-break](https://github.com/anu361/LeetCode/tree/master/0139-word-break) |
 | [0224-basic-calculator](https://github.com/anu361/LeetCode/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/anu361/LeetCode/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/anu361/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/anu361/LeetCode/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/anu361/LeetCode/tree/master/0049-group-anagrams) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/anu361/LeetCode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0139-word-break](https://github.com/anu361/LeetCode/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/anu361/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/anu361/LeetCode/tree/master/0146-lru-cache) |
 | [0242-valid-anagram](https://github.com/anu361/LeetCode/tree/master/0242-valid-anagram) |
@@ -200,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/anu361/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0120-triangle](https://github.com/anu361/LeetCode/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/anu361/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0139-word-break](https://github.com/anu361/LeetCode/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/anu361/LeetCode/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/anu361/LeetCode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/anu361/LeetCode/tree/master/0416-partition-equal-subset-sum) |
@@ -403,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/anu361/LeetCode/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/anu361/LeetCode/tree/master/0139-word-break) |
 ## Union-Find
 |  |
 | ------- |
@@ -460,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/anu361/LeetCode/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/anu361/LeetCode/tree/master/0139-word-break) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -508,4 +514,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1447-simplified-fractions](https://github.com/anu361/LeetCode/tree/master/1447-simplified-fractions) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/anu361/LeetCode/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
