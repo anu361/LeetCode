@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/anu361/LeetCode/tree/master/0146-lru-cache) |
 | [0242-valid-anagram](https://github.com/anu361/LeetCode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/anu361/LeetCode/tree/master/0347-top-k-frequent-elements) |
+| [0355-design-twitter](https://github.com/anu361/LeetCode/tree/master/0355-design-twitter) |
 | [0496-next-greater-element-i](https://github.com/anu361/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0781-rabbits-in-forest](https://github.com/anu361/LeetCode/tree/master/0781-rabbits-in-forest) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/anu361/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -239,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/anu361/LeetCode/tree/master/0146-lru-cache) |
 | [0147-insertion-sort-list](https://github.com/anu361/LeetCode/tree/master/0147-insertion-sort-list) |
 | [0206-reverse-linked-list](https://github.com/anu361/LeetCode/tree/master/0206-reverse-linked-list) |
+| [0355-design-twitter](https://github.com/anu361/LeetCode/tree/master/0355-design-twitter) |
 | [0707-design-linked-list](https://github.com/anu361/LeetCode/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/anu361/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/anu361/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0173-binary-search-tree-iterator](https://github.com/anu361/LeetCode/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/anu361/LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/anu361/LeetCode/tree/master/0232-implement-queue-using-stacks) |
+| [0355-design-twitter](https://github.com/anu361/LeetCode/tree/master/0355-design-twitter) |
 | [0707-design-linked-list](https://github.com/anu361/LeetCode/tree/master/0707-design-linked-list) |
 ## Queue
 |  |
@@ -343,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/anu361/LeetCode/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/anu361/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/anu361/LeetCode/tree/master/0347-top-k-frequent-elements) |
+| [0355-design-twitter](https://github.com/anu361/LeetCode/tree/master/0355-design-twitter) |
 | [0407-trapping-rain-water-ii](https://github.com/anu361/LeetCode/tree/master/0407-trapping-rain-water-ii) |
 | [0506-relative-ranks](https://github.com/anu361/LeetCode/tree/master/0506-relative-ranks) |
 | [0743-network-delay-time](https://github.com/anu361/LeetCode/tree/master/0743-network-delay-time) |
